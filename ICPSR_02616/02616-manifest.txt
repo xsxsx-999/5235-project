@@ -1,0 +1,32 @@
+File Manifest for ICPSR 2616
+
+Heath, A. F. (Anthony Francis), R. Jowell, and J.K. Curtice. British
+General Election Panel Survey, 1992-1997  . ICPSR02616-v1. Colchester,
+England: ESRC Data Archive/Ann Arbor, MI: Inter-university Consortium for
+Political and Social Research  [distributors], 2018-01-29.
+http://doi.org/10.3886/ICPSR02616.v1
+
+
+Study-level Documentation
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    02616-descriptioncitation.pdf       -       -         -       2018-01-29  -
+
+    02616-related_literature.txt        -       -         -       daily       -
+
+    02616-manifest.txt                  -       -         -       daily       -
+
+
+DS0001 British General Election Panel Survey, 1992-1997
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    02616-0001-Codebook.pdf             -       -         -       1999-01-20  69837f96601ec62cec87412b990901e3
+
+    02616-0001-Data.por                 -       3,534     1684    1999-01-20  f2ab06e6218baf56087fb3bbd9bcb4db
+
+    02616-0001-Data_dictionary.txt      -       -         -       1999-01-20  0941da96e00fddf3a0a48759446794e0
+

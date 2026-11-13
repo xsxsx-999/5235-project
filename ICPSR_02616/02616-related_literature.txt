@@ -1,0 +1,48 @@
+Bibliography
+British General Election Panel Survey, 1992-1997
+
+This bibliography includes published and unpublished works that are related 
+to ICPSR study 2616. It includes works that are based on primary
+or secondary analysis of the data, or which describe or critique those
+data or the collection methodology. 
+
+If you publish a work or know of other works that are based on these data,
+please send the complete citation and name of the ICPSR study used to:
+icpsrbibliography@umich.edu
+
+
+1. Abramson, Paul R., "Of Time and Partisan Instability in Britain."
+British Journal of Political Science. Jul 1992, 22, (3), 381 - 395. DOI:
+10.1017/S0007123400006438
+
+2. Anderson, Christopher J.; Mendes, Silvia M.; Tverdova, Yuliya V.,
+"Endogenous economic voting: evidence from the 1997 British election."
+Electoral Studies. Dec 2004, 23, (4), 683 - 708. DOI:
+10.1016/j.electstud.2003.10.001
+
+3. Madson, Gabriel J., "How Voters Use Issues." Dissertation, Duke
+University, 2021.
+Abstract: https://dukespace.lib.duke.edu/dspace/handle/10161/23100
+
+4. McAllister, Ian, "Calculating or capricious? The new politics of late
+deciding voters." In Farrell, David M.; Schmitt-Beck, Rudiger, Do Political
+Campaigns Matter? Campaign Effects in Elections and Referendums.
+Routledge/ECPR Studies in European Political Science. 22 - 40, London, UK:
+Routledge,2002.
+Abstract: https://dukespace.lib.duke.edu/dspace/handle/10161/23100
+
+5. McLean, Iain; Heath, Anthony; Taylor, Bridget, "Were the 1994 Euro- and
+local elections in Britain really second-order? Evidence from the British
+Election Panel Study." In Farrell, David M.; Broughton, David; Denver,
+David; Fisher, Justin, British Elections and Parties Yearbook 1996. 1 - 20,
+Portland, OR: Frank Cass,1996.
+Abstract: https://dukespace.lib.duke.edu/dspace/handle/10161/23100
+
+6. Schoen, Harald, Wahlerwandel und Wechselwahl: Eine vergleichende
+Untersuchung. Wiesbaden, Germany: VS Verlag fuer Sozialwissenschaften,
+2003. DOI: 10.1007/978-3-322-80478-5
+Abstract: https://dukespace.lib.duke.edu/dspace/handle/10161/23100
+
+7. Yoon, Kwang-Il, "Symbolic Politics: A British Case." Korean Political
+Science Review. 2011, 45, (6), 113 - 125. DOI: 10.18854/kpsr.2011.45.6.006
+Abstract: https://dukespace.lib.duke.edu/dspace/handle/10161/23100
