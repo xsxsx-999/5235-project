@@ -18,103 +18,50 @@ A6,Treated: Labour vote in 1992,Figure 1,38.78504672897196,38.9,%,-0.11495327102
 A6,Treated: Labour vote in 1997,Figure 1,57.943925233644855,58.3,%,-0.35607476635514246,Small differences in sample composition.,0.35607476635514246,Close,A
 A6,Control: Labour vote in 1992,Figure 1,32.29317851959361,32.2,%,0.09317851959360723,Small differences in sample composition.,0.09317851959360723,Close,A
 A6,Control: Labour vote in 1997,Figure 1,43.10595065312046,43.0,%,0.10595065312045904,Small differences in sample composition.,0.10595065312045904,Close,A
-A7,Bivariate DiD: All readers,"Table 2, Column 1",8.346106371146266,8.6,pp,-0.25389362885373323,Small differences in treatment and control samples.,0.25389362885373323,Close,A
-A10,Prior Labour Vote: Treated,Table 3,0.388,0.389,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Labour Vote: Untreated,Table 3,0.323,0.323,0–1 scale,0.0,Possible differences in covariate coding and imputation.,0.0,Exact,A
-A10,Prior Labour Vote: Covariate difference,Table 3,0.065,0.066,0–1 scale,-0.0010000000000000009,Paper differences calculated from reported group means.,0.0010000000000000009,Close,A
-A10,Prior Conservative Vote: Treated,Table 3,0.383,0.389,0–1 scale,-0.006000000000000005,Possible differences in covariate coding and imputation.,0.006000000000000005,Close,A
-A10,Prior Conservative Vote: Untreated,Table 3,0.404,0.404,0–1 scale,0.0,Possible differences in covariate coding and imputation.,0.0,Exact,A
-A10,Prior Conservative Vote: Covariate difference,Table 3,-0.021,-0.015,0–1 scale,-0.006000000000000002,Paper differences calculated from reported group means.,0.006000000000000002,Close,A
-A10,Prior Liberal Vote: Treated,Table 3,0.164,0.156,0–1 scale,0.008000000000000007,Possible differences in covariate coding and imputation.,0.008000000000000007,Close,A
-A10,Prior Liberal Vote: Untreated,Table 3,0.187,0.188,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Liberal Vote: Covariate difference,Table 3,-0.024,-0.032,0–1 scale,0.008,Paper differences calculated from reported group means.,0.008,Close,A
-A10,Prior Labour Party Identification: Treated,Table 3,0.336,0.337,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Labour Party Identification: Untreated,Table 3,0.315,0.314,0–1 scale,0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Labour Party Identification: Covariate difference,Table 3,0.021,0.023,0–1 scale,-0.0019999999999999983,Paper differences calculated from reported group means.,0.0019999999999999983,Close,A
-A10,Prior Conservative Party Identification: Treated,Table 3,0.407,0.412,0–1 scale,-0.0050000000000000044,Possible differences in covariate coding and imputation.,0.0050000000000000044,Close,A
-A10,Prior Conservative Party Identification: Untreated,Table 3,0.419,0.418,0–1 scale,0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Conservative Party Identification: Covariate difference,Table 3,-0.013,-0.006,0–1 scale,-0.006999999999999999,Paper differences calculated from reported group means.,0.006999999999999999,Close,A
-A10,Prior Liberal Party Identification: Treated,Table 3,0.14,0.133,0–1 scale,0.007000000000000006,Possible differences in covariate coding and imputation.,0.007000000000000006,Close,A
-A10,Prior Liberal Party Identification: Untreated,Table 3,0.153,0.154,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Liberal Party Identification: Covariate difference,Table 3,-0.013,-0.021,0–1 scale,0.008000000000000002,Paper differences calculated from reported group means.,0.008000000000000002,Close,A
-A10,Prior Labour Party Support: Treated,Table 3,0.487,0.488,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Labour Party Support: Untreated,Table 3,0.462,0.462,0–1 scale,0.0,Possible differences in covariate coding and imputation.,0.0,Exact,A
-A10,Prior Labour Party Support: Covariate difference,Table 3,0.025,0.026,0–1 scale,-0.0009999999999999974,Paper differences calculated from reported group means.,0.0009999999999999974,Close,A
-A10,Prior Conservative Party Support: Treated,Table 3,0.521,0.524,0–1 scale,-0.0030000000000000027,Possible differences in covariate coding and imputation.,0.0030000000000000027,Close,A
-A10,Prior Conservative Party Support: Untreated,Table 3,0.521,0.522,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Conservative Party Support: Covariate difference,Table 3,0.0,0.002,0–1 scale,-0.002,Paper differences calculated from reported group means.,0.002,Close,A
-A10,Prior Political Knowledge: Treated,Table 3,0.544,0.545,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Political Knowledge: Untreated,Table 3,0.672,0.671,0–1 scale,0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Political Knowledge: Covariate difference,Table 3,-0.128,-0.126,0–1 scale,-0.0020000000000000018,Paper differences calculated from reported group means.,0.0020000000000000018,Close,A
-A10,Prior Television Viewer: Treated,Table 3,0.28,0.218,0–1 scale,0.06200000000000003,Possible differences in covariate coding and imputation.,0.06200000000000003,Large difference,A
-A10,Prior Television Viewer: Untreated,Table 3,0.36,0.289,0–1 scale,0.07100000000000001,Possible differences in covariate coding and imputation.,0.07100000000000001,Large difference,A
-A10,Prior Television Viewer: Covariate difference,Table 3,-0.08,-0.071,0–1 scale,-0.009000000000000008,Paper differences calculated from reported group means.,0.009000000000000008,Close,A
-A10,Prior Ideology: Treated,Table 3,0.594,0.55,0–1 scale,0.04399999999999993,Possible differences in covariate coding and imputation.,0.04399999999999993,Moderate difference,A
-A10,Prior Ideology: Untreated,Table 3,0.575,0.535,0–1 scale,0.039999999999999925,Possible differences in covariate coding and imputation.,0.039999999999999925,Moderate difference,A
-A10,Prior Ideology: Covariate difference,Table 3,0.018,0.015,0–1 scale,0.002999999999999999,Paper differences calculated from reported group means.,0.002999999999999999,Close,A
-A10,Prior Ideological Moderation: Treated,Table 3,0.685,0.65,0–1 scale,0.03500000000000003,Possible differences in covariate coding and imputation.,0.03500000000000003,Moderate difference,A
-A10,Prior Ideological Moderation: Untreated,Table 3,0.677,0.652,0–1 scale,0.025000000000000022,Possible differences in covariate coding and imputation.,0.025000000000000022,Moderate difference,A
-A10,Prior Ideological Moderation: Covariate difference,Table 3,0.008,-0.002,0–1 scale,0.01,Paper differences calculated from reported group means.,0.01,Close,A
-A10,Prior Authoritarianism: Treated,Table 3,0.479,0.537,0–1 scale,-0.05800000000000005,Possible differences in covariate coding and imputation.,0.05800000000000005,Large difference,A
-A10,Prior Authoritarianism: Untreated,Table 3,0.469,0.528,0–1 scale,-0.05900000000000005,Possible differences in covariate coding and imputation.,0.05900000000000005,Large difference,A
-A10,Prior Authoritarianism: Covariate difference,Table 3,0.01,0.009,0–1 scale,0.0010000000000000009,Paper differences calculated from reported group means.,0.0010000000000000009,Close,A
-A10,Prior Trade Union Member: Treated,Table 3,0.22,0.218,0–1 scale,0.0020000000000000018,Possible differences in covariate coding and imputation.,0.0020000000000000018,Close,A
-A10,Prior Trade Union Member: Untreated,Table 3,0.239,0.24,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Prior Trade Union Member: Covariate difference,Table 3,-0.02,-0.022,0–1 scale,0.0019999999999999983,Paper differences calculated from reported group means.,0.0019999999999999983,Close,A
-A10,Prior Working-Class Identification: Treated,Table 3,0.706,0.716,0–1 scale,-0.010000000000000009,Possible differences in covariate coding and imputation.,0.010000000000000009,Close,A
-A10,Prior Working-Class Identification: Untreated,Table 3,0.581,0.581,0–1 scale,0.0,Possible differences in covariate coding and imputation.,0.0,Exact,A
-A10,Prior Working-Class Identification: Covariate difference,Table 3,0.124,0.135,0–1 scale,-0.01100000000000001,Paper differences calculated from reported group means.,0.01100000000000001,Close,A
-A10,Parents Voted Labour: Treated,Table 3,0.435,0.436,0–1 scale,-0.0010000000000000009,Possible differences in covariate coding and imputation.,0.0010000000000000009,Close,A
-A10,Parents Voted Labour: Untreated,Table 3,0.354,0.354,0–1 scale,0.0,Possible differences in covariate coding and imputation.,0.0,Exact,A
-A10,Parents Voted Labour: Covariate difference,Table 3,0.08,0.082,0–1 scale,-0.0020000000000000018,Paper differences calculated from reported group means.,0.0020000000000000018,Close,A
-A10,Prior Coping with Mortgage: Treated,Table 3,0.299,0.291,0–1 scale,0.008000000000000007,Possible differences in covariate coding and imputation.,0.008000000000000007,Close,A
-A10,Prior Coping with Mortgage: Untreated,Table 3,0.337,0.337,0–1 scale,0.0,Possible differences in covariate coding and imputation.,0.0,Exact,A
-A10,Prior Coping with Mortgage: Covariate difference,Table 3,-0.038,-0.046,0–1 scale,0.008,Paper differences calculated from reported group means.,0.008,Close,A
-A10,Prior Education: Treated,Table 3,0.284,0.598,0–1 scale,-0.314,Possible differences in covariate coding and imputation.,0.314,Large difference,A
-A10,Prior Education: Untreated,Table 3,0.384,0.514,0–1 scale,-0.13,Possible differences in covariate coding and imputation.,0.13,Large difference,A
-A10,Prior Education: Covariate difference,Table 3,-0.1,0.084,0–1 scale,-0.184,Paper differences calculated from reported group means.,0.184,Large difference,A
-A10,Prior Income: Treated,Table 3,0.534,0.469,0–1 scale,0.06500000000000006,Possible differences in covariate coding and imputation.,0.06500000000000006,Large difference,A
-A10,Prior Income: Untreated,Table 3,0.615,0.386,0–1 scale,0.22899999999999998,Possible differences in covariate coding and imputation.,0.22899999999999998,Large difference,A
-A10,Prior Income: Covariate difference,Table 3,-0.081,0.083,0–1 scale,-0.164,Paper differences calculated from reported group means.,0.164,Large difference,A
-A10,Prior Age: Treated,Table 3,0.472,0.464,0–1 scale,0.007999999999999952,Possible differences in covariate coding and imputation.,0.007999999999999952,Close,A
-A10,Prior Age: Untreated,Table 3,0.488,0.453,0–1 scale,0.034999999999999976,Possible differences in covariate coding and imputation.,0.034999999999999976,Moderate difference,A
-A10,Prior Age: Covariate difference,Table 3,-0.016,0.011,0–1 scale,-0.027,Paper differences calculated from reported group means.,0.027,Moderate difference,A
-A10,Gender: Treated,Table 3,0.542,0.508,0–1 scale,0.03400000000000003,Possible differences in covariate coding and imputation.,0.03400000000000003,Moderate difference,A
-A10,Gender: Untreated,Table 3,0.444,0.442,0–1 scale,0.0020000000000000018,Possible differences in covariate coding and imputation.,0.0020000000000000018,Close,A
-A10,Gender: Covariate difference,Table 3,0.098,0.066,0–1 scale,0.032,Paper differences calculated from reported group means.,0.032,Moderate difference,A
-A10,White: Treated,Table 3,0.986,0.986,0–1 scale,0.0,Possible differences in covariate coding and imputation.,0.0,Exact,A
-A10,White: Untreated,Table 3,0.976,0.976,0–1 scale,0.0,Possible differences in covariate coding and imputation.,0.0,Exact,A
-A10,White: Covariate difference,Table 3,0.01,0.01,0–1 scale,0.0,Paper differences calculated from reported group means.,0.0,Exact,A
+A7,Bivariate DiD: All readers,"Table 2, Column 1",8.346106371146053,8.6,pp,-0.2538936288539464,Small differences in treatment and control samples.,0.2538936288539464,Close,A
 A11,Number of habitual readers,Table 2,100.0,102.0,n,-2.0,Possible differences in the habitual readership definition.,2.0,Close,A
-B1,Multivariate Probit: All readers,"Table 2, Column 2",11.401594499073692,12.2,pp,-0.7984055009263074,Differences in covariate coding and missing value imputation.,0.7984055009263074,Close,B
-B1,Multivariate Probit standard error,"Table 2, Column 2",3.5698789907655555,3.6,pp,-0.030121009234444607,Differences in model specification and sample composition.,0.030121009234444607,Close,B
-B3,Exact Matching DiD,"Table 2, Column 3",7.455671864986188,10.9,pp,-3.444328135013812,Differences in matching weights and matched samples.,3.444328135013812,Moderate difference,B
-B3,Exact Matching DiD standard error,"Table 2, Column 3",3.3535937530656192,4.1,pp,-0.7464062469343804,Differences in matching weights and variance estimation.,0.7464062469343804,Close,B
-B3,Exact Matching Probit,"Table 2, Column 4",8.836852503196079,14.0,pp,-5.163147496803921,Differences in matching weights and covariate coding.,5.163147496803921,Large difference,B
-B3,Exact Matching Probit standard error,"Table 2, Column 4",4.710305562312754,6.0,pp,-1.2896944376872463,Differences in matched samples and variance estimation.,1.2896944376872463,Close,B
-C2,Former Readers Placebo Effect,Page 403,-3.6287758346581565,-3.59,pp,-0.038775834658156594,Minor differences in former-reader classification.,0.038775834658156594,Close,C
-C2,Former Readers Placebo standard error,Page 403,3.8093706520637003,3.8,pp,0.009370652063700469,Minor differences in sample composition.,0.009370652063700469,Close,C
-C3,All treated readers,Figure 2,161.0,179.0,n,-18.0,Different handling of missing and invalid voting responses.,18.0,Large difference,C
-C3,Habitual treated readers,Figure 2,76.0,83.0,n,-7.0,Differences in sample restrictions and habitual readership.,7.0,Moderate difference,C
-C3,Untreated readers,Figure 2,1037.0,1151.0,n,-114.0,Different handling of missing voting intentions.,114.0,Moderate difference,C
-C4,1996 baseline Probit coefficient,Page 403,0.6779800961018542,0.71,Coefficient,-0.032019903898145796,1992 controls are retained; the model did not fully converge.,0.032019903898145796,Moderate difference,C
-C4,1996 baseline standard error,Page 403,0.1767274358509112,0.18,Coefficient,-0.0032725641490888024,Different covariates and sample restrictions.,0.0032725641490888024,Close,C
-C4,1996 baseline sample size,Page 403,1216.0,1330.0,n,-114.0,Different handling of missing 1996 voting responses.,114.0,Moderate difference,C
-C4,1996 baseline marginal effect,Page 403,9.952477711791625,10.0,pp,-0.04752228820837523,Approximate paper benchmark; marginal effect definition may differ.,0.04752228820837523,Close,C
-C5,Sun: DiD,Appendix Table 2A,6.168359941944954,6.2,pp,-0.03164005805504644,"Differences in matching weights, covariates, small samples, or model estimation.",0.03164005805504644,Close,C
-C5,Non-Sun: DiD,Appendix Table 2A,14.641773321018375,16.1,pp,-1.4582266789816263,"Differences in matching weights, covariates, small samples, or model estimation.",1.4582266789816263,Close,C
-C5,Sun: Probit,Appendix Table 2A,9.010546159796002,10.7,pp,-1.6894538402039974,"Differences in matching weights, covariates, small samples, or model estimation.",1.6894538402039974,Close,C
-C5,Non-Sun: Probit,Appendix Table 2A,15.29297819601753,16.0,pp,-0.7070218039824692,"Differences in matching weights, covariates, small samples, or model estimation.",0.7070218039824692,Close,C
-C5,Sun: Exact DiD,Appendix Table 2A,6.329113924050676,8.2,pp,-1.8708860759493229,"Differences in matching weights, covariates, small samples, or model estimation.",1.8708860759493229,Close,C
-C5,Non-Sun: Exact DiD,Appendix Table 2A,9.986130374479925,16.6,pp,-6.613869625520076,"Differences in matching weights, covariates, small samples, or model estimation.",6.613869625520076,Large difference,C
-C5,Sun: Exact Probit,Appendix Table 2A,5.786910337304143,11.9,pp,-6.113089662695858,"Differences in matching weights, covariates, small samples, or model estimation.",6.113089662695858,Large difference,C
-C5,Non-Sun: Exact Probit,Appendix Table 2A,12.493609987736782,22.4,pp,-9.906390012263216,"Differences in matching weights, covariates, small samples, or model estimation.",9.906390012263216,Large difference,C
-C5,Sun: Genetic DiD,Appendix Table 2A,14.465408805031474,8.2,pp,6.265408805031475,"Differences in matching weights, covariates, small samples, or model estimation.",6.265408805031475,Large difference,C
-C5,Non-Sun: Genetic DiD,Appendix Table 2A,14.54545454545453,23.6,pp,-9.05454545454547,"Differences in matching weights, covariates, small samples, or model estimation.",9.05454545454547,Large difference,C
-C5,Sun: Genetic Probit,Appendix Table 2A,15.59714840290731,12.6,pp,2.9971484029073103,Alternative marginal effect estimation and model identification problems.,2.9971484029073103,Moderate difference,C
-C5,Non-Sun: Genetic Probit,Appendix Table 2A,32.86200446962985,16.1,pp,16.76200446962985,Alternative marginal effect estimation and model identification problems.,16.76200446962985,Large difference,C
+B1,Multivariate Probit: All readers,"Table 2, Column 2",11.311905642080072,12.2,pp,-0.8880943579199272,Differences in covariate coding and missing value imputation.,0.8880943579199272,Close,B
+B1,Multivariate Probit standard error,"Table 2, Column 2",3.5695945630163908,3.6,pp,-0.030405436983609313,Differences in model specification and sample composition.,0.030405436983609313,Close,B
+B3,Exact Matching DiD,"Table 2, Column 3",7.53265537648578,10.9,pp,-3.36734462351422,Differences in matching weights and matched samples.,3.36734462351422,Moderate difference,B
+B3,Exact Matching DiD standard error,"Table 2, Column 3",4.179307756940457,4.1,pp,0.079307756940457,Differences in matching weights and variance estimation.,0.079307756940457,Close,B
+B3,Exact Matching Probit,"Table 2, Column 4",7.469850709229531,14.0,pp,-6.530149290770469,Differences in matching weights and covariate coding.,6.530149290770469,Large difference,B
+B3,Exact Matching Probit standard error,"Table 2, Column 4",5.242052840969735,6.0,pp,-0.7579471590302651,Differences in matched samples and variance estimation.,0.7579471590302651,Close,B
+B5,Genetic Matching DiD,"Table 2, Column 5",11.6822429906542,10.4,pp,1.2822429906541988,Differences in matching constraints.,1.2822429906541988,Close,B
+B5,Genetic Matching Probit,"Table 2, Column 6",8.227536730741319,9.6,pp,-1.372463269258681,Differences in matching constraints.,1.372463269258681,Close,B
+B7,IV estimate,"Table 2, Column 7",10.660563542252198,10.9,pp,-0.23943645774780187,Close replication.,0.23943645774780187,Close,B
+B8,Habitual: 1. Unmatched DiD,"Table 2, lower panel",11.187227866473192,12.7,pp,-1.5127721335268074,Two fewer habitual readers; small matched samples.,1.5127721335268074,Close,B
+B8,Habitual: 2. Unmatched Probit,"Table 2, lower panel",18.994151274895472,23.1,pp,-4.105848725104529,Two fewer habitual readers; small matched samples.,4.105848725104529,Moderate difference,B
+B8,Habitual: 3. Exact matching DiD,"Table 2, lower panel",12.609032314691909,17.9,pp,-5.29096768530809,Two fewer habitual readers; small matched samples.,5.29096768530809,Large difference,B
+B8,Habitual: 4. Exact matching Probit,"Table 2, lower panel",15.243833083355229,23.4,pp,-8.15616691664477,Two fewer habitual readers; small matched samples.,8.15616691664477,Large difference,B
+B8,Habitual: 5. Genetic matching DiD,"Table 2, lower panel",9.000000000000016,15.8,pp,-6.799999999999985,Two fewer habitual readers; small matched samples.,6.799999999999985,Large difference,B
+B8,Habitual: 6. Genetic matching Probit,"Table 2, lower panel",21.42435561817636,25.7,pp,-4.275644381823639,Two fewer habitual readers; small matched samples.,4.275644381823639,Moderate difference,B
+B8,Habitual: 7. Instrumental variables,"Table 2, lower panel",12.260513554895041,13.4,pp,-1.139486445104959,Two fewer habitual readers; small matched samples.,1.139486445104959,Close,B
+C1,Placebo: full sample,"Table 3, last row",6.029515177559874,6.6,pp,-0.5704848224401253,Close replication.,0.5704848224401253,Close,C
+C1,Placebo: exact matching,"Table 3, last row",1.9767187887122784,2.2,pp,-0.22328121128772183,Differences in matched samples.,0.22328121128772183,Close,C
+C1,Placebo: genetic matching,"Table 3, last row",3.1207859757272196,1.7,pp,1.4207859757272197,Sensitive to exact-matching constraints.,1.4207859757272197,Close,C
+C2,Former Readers Placebo Effect,Page 403,-3.6287758346581898,-3.59,pp,-0.0387758346581899,Minor differences in former-reader classification.,0.0387758346581899,Close,C
+C2,Former Readers Placebo standard error,Page 403,3.8093706520637545,3.8,pp,0.009370652063754648,Minor differences in sample composition.,0.009370652063754648,Close,C
+C3,All treated readers,Figure 2,176.0,179.0,n,-3.0,Small differences in sample restrictions.,3.0,Close,C
+C3,Habitual treated readers,Figure 2,82.0,83.0,n,-1.0,Differences in sample restrictions and habitual readership.,1.0,Close,C
+C3,Untreated readers,Figure 2,1121.0,1151.0,n,-30.0,Small differences in sample restrictions.,30.0,Close,C
+C4,1996 baseline Probit coefficient,Page 403,0.6512187746149372,0.71,Coefficient,-0.05878122538506281,Only the vote variables are measured in 1996; other controls are from 1992.,0.05878122538506281,Large difference,C
+C4,1996 baseline standard error,Page 403,0.16222237761330163,0.18,Coefficient,-0.01777762238669836,Different covariates and sample restrictions.,0.01777762238669836,Close,C
+C4,1996 baseline sample size,Page 403,1323.0,1330.0,n,-7.0,Small differences in sample restrictions.,7.0,Close,C
+C4,1996 baseline marginal effect,Page 403,10.44260500318312,10.0,pp,0.4426050031831199,Approximate paper benchmark; marginal effect definition may differ.,0.4426050031831199,Close,C
+C5,Sun: DiD,Appendix Table 2A,6.168359941944847,6.2,pp,-0.03164005805515302,"Differences in matching weights, covariates, small samples, or model estimation.",0.03164005805515302,Close,C
+C5,Non-Sun: DiD,Appendix Table 2A,14.641773321018658,16.1,pp,-1.4582266789813438,"Differences in matching weights, covariates, small samples, or model estimation.",1.4582266789813438,Close,C
+C5,Sun: Probit,Appendix Table 2A,8.85384092460853,10.7,pp,-1.8461590753914692,"Differences in matching weights, covariates, small samples, or model estimation.",1.8461590753914692,Close,C
+C5,Non-Sun: Probit,Appendix Table 2A,15.430436167087707,16.0,pp,-0.5695638329122925,"Differences in matching weights, covariates, small samples, or model estimation.",0.5695638329122925,Close,C
+C5,Sun: Exact DiD,Appendix Table 2A,4.658491481913665,8.2,pp,-3.541508518086334,"Differences in matching weights, covariates, small samples, or model estimation.",3.541508518086334,Moderate difference,C
+C5,Non-Sun: Exact DiD,Appendix Table 2A,15.70429782183779,16.6,pp,-0.8957021781622121,"Differences in matching weights, covariates, small samples, or model estimation.",0.8957021781622121,Close,C
+C5,Sun: Exact Probit,Appendix Table 2A,2.187643903737957,11.9,pp,-9.712356096262043,"Differences in matching weights, covariates, small samples, or model estimation.",9.712356096262043,Large difference,C
+C5,Non-Sun: Exact Probit,Appendix Table 2A,,22.4,pp,,"Differences in matching weights, covariates, small samples, or model estimation.",,Unavailable,C
+C5,Sun: Genetic DiD,Appendix Table 2A,11.949685534591199,8.2,pp,3.7496855345911992,"Differences in matching weights, covariates, small samples, or model estimation.",3.7496855345911992,Moderate difference,C
+C5,Non-Sun: Genetic DiD,Appendix Table 2A,18.181818181818166,23.6,pp,-5.418181818181836,"Differences in matching weights, covariates, small samples, or model estimation.",5.418181818181836,Large difference,C
+C5,Sun: Genetic Probit,Appendix Table 2A,,12.6,pp,,Not estimable: the Probit does not converge in the small matched samples.,,Unavailable,C
+C5,Non-Sun: Genetic Probit,Appendix Table 2A,,16.1,pp,,Not estimable: the Probit does not converge in the small matched samples.,,Unavailable,C
 C6,Largest absolute covariate difference,Page 403,0.1275958656050351,0.134,0–1 scale,-0.0064041343949649,Differences in covariate coding and sample composition.,0.0064041343949649,Close,C
-C7,Conservative voters: Reader defection,Page 405,38.80597014925373,36.5,%,2.3059701492537314,Differences in readership coding and sample restrictions.,2.3059701492537314,Moderate difference,C
+C7,Conservative voters: Reader defection,Page 405,35.051546391752574,36.5,%,-1.4484536082474264,Differences in readership coding and sample restrictions.,1.4484536082474264,Close,C
 C7,Labour voters: Reader defection,Page 405,35.294117647058826,36.6,%,-1.3058823529411754,Differences in readership coding and sample restrictions.,1.3058823529411754,Close,C
 C8,Labour voters: Panel attrition,Page 405,46.227316141356255,47.0,%,-0.7726838586437452,Possible differences in panel eligibility and attrition definition.,0.7726838586437452,Close,C
 C8,Conservative voters: Panel attrition,Page 405,44.6215139442231,44.0,%,0.6215139442231035,Possible differences in panel eligibility and attrition definition.,0.6215139442231035,Close,C
