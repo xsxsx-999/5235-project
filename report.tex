@@ -1,0 +1,578 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage[margin=1.06in]{geometry}
+\usepackage{array,booktabs,tabularx,float}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{
+  pdftitle={Do Newspapers Persuade Voters? A Replication of Ladd and Lenz (2009)},
+  pdfauthor={Shuxuan Xu, Xiaohui Ma, Xiying Chen}
+}
+
+\linespread{1.08}
+\setlength{\parindent}{1.4em}
+\setlength{\emergencystretch}{1.2em}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{0pt}
+\setlength{\belowcaptionskip}{5pt}
+\counterwithin{table}{section}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+
+\title{\bfseries Do Newspapers Persuade Voters?\\[0.25em]
+  \large\normalfont A Replication of Ladd \& Lenz (2009)}
+\author{Shuxuan Xu (sx2412) \and Xiaohui Ma (xm2352) \and Xiying Chen (xc2781)}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section[The Setting {[A]}]{The Setting\quad{\normalsize\normalfont\itshape [A]}}
+
+\subsection{Background}
+
+In most established democracies, support for parties changes only slowly. Ladd and Lenz (2009)
+start from a long-standing question about the source of this stability: does it come from
+citizens, whose opinions resist persuasion, or from elites and the media, whose messages shape
+opinion? For decades, the dominant answer was the former. Early studies concluded that mass
+communication mostly reinforces existing attitudes rather than changing them. More recent work
+argues that the failure to detect media persuasion may stem not from its absence but from
+methodological obstacles.
+
+The question matters because the two answers imply very different distributions of political
+power: if the media can move votes, those who control them hold real influence over elections.
+Here the authors study this using a rare event: between the 1992 and 1997 UK elections, four
+newspapers unexpectedly switched to endorsing Labour. With panel data, they ask whether readers of
+these papers became more likely to vote Labour than similar non-readers.
+
+Formally, let \(Z_i = 1\) if respondent \(i\) read a switching paper, and \(Y_i(1)\), \(Y_i(0)\)
+indicate a Labour vote in 1997 with and without the switch. The quantity of interest is the effect
+on readers, the average treatment effect on the treated, \(\text{ATT} = E[Y_i(1) - Y_i(0) \mid Z_i
+= 1]\).
+
+\subsection{Data Introduction}
+
+Between the 1992 and 1997 UK elections, four newspapers that had not previously backed Labour
+switched to endorsing it: \emph{The Sun}, \emph{Daily Star}, \emph{Independent} and
+\emph{Financial Times}. Because the switch was abrupt, affected only some papers, was not leaked
+in advance and, for The Sun, was dictated by its owner, it addresses the four obstacles of earlier
+research (no variation in the message, poorly measured exposure, self-selection and reverse
+causality).
+
+The data come from the British Election Panel Study 1992--97 (BEPS; ICPSR 2616), which interviewed
+the same national sample in 1992, 1994, 1995 and 1996, before the switch, and once after the 1997
+election.
+
+Here we summarise the main elements of the data:
+
+\begin{itemize}
+\item \textbf{Sample:} respondents who voted in both 1992 and 1997.
+\item \textbf{Treatment:} read a switching paper in 1996, or in the last earlier interview (211
+people); \textbf{habitual readers} read one in every pre-switch wave in which they were
+interviewed (102 people).
+\item \textbf{Control:} people who usually read a newspaper that did not switch to Labour or did
+not regularly read a daily newspaper (1,382 people).
+\item \textbf{Outcome:} voted Labour in 1997, with the 1992 vote as the baseline for a DiD design.
+\item \textbf{Covariates:} over 20 characteristics measured in 1992, so they cannot be affected by
+treatment. Examples include age, income, and party identification.
+\end{itemize}
+
+\subsection{What is known/unknown?}
+
+For each respondent, BEPS records the newspaper read before the switch, the vote in 1992 and in
+1997, and a set of 1992 characteristics. For readers of the switching papers, their 1997 vote
+after the switch (\(Y_i(1)\)) is observed.
+
+We never observe how the same readers would have voted had their paper not switched(\(Y_i(0)\)). A
+simple 1997 comparison of readers and non-readers does not fill this gap, as readers may have
+differed before the switch. This indicats that naive difference equals the ATT plus bias.
+
+Fortunately, the panel structure makes progress possible. Because readership and vote are observed
+before the switch, the change in Labour vote among similar non-readers can stand in for how
+readers' votes would have changed without the switch, provided the two groups would have followed
+parallel trends.
+
+\section{The Results}
+
+\subsection{Main Empirical Findings}
+
+The main finding of Ladd and Lenz (2009) is that the news media can influence voters' political
+preferences and voting behavior. Before the 1997 UK general election, four major British
+newspapers switched to supporting the Labour Party. The authors find that existing readers of
+these newspapers were more likely to vote for Labour in 1997 than those who did not read them.
+This result provides evidence of media persuasion.
+
+To estimate the effect of the endorsement changes, the authors use Difference-in-Differences
+(DiD). The sample includes 1,593 respondents, with 211 voters in the treatment group and 1,382 in
+the control group. As shown in Figure 1 of the original paper, Labour voting increased from 38.9\%
+to 58.3\% in the treatment group and from 32.2\% to 43.0\% in the control group. The increases
+were 19.4 and 10.8 percentage points, respectively. The DiD estimate is therefore 8.6 percentage
+points, with a standard error of 3.0 percentage points. This effect is statistically significant.
+Under the parallel trends assumption, the result suggests that the endorsement changes increased
+the probability of voting for Labour by 8.6 percentage points among treated readers (Ladd \& Lenz,
+2009, pp. 399--400).
+
+The authors then examine whether this finding is sensitive to the choice of statistical method. As
+shown in Table 2 of the original paper, all seven estimation approaches produce positive treatment
+effects, which the authors report as statistically significant at conventional levels. For all
+treated readers, the estimated effects range from 8.6 to 14.0 percentage points. The effect
+remains positive after controlling for or balancing observed characteristics, suggesting that
+differences in these characteristics alone are unlikely to explain the results.
+
+Across the same seven approaches, the estimated effects are consistently larger for habitual
+readers, ranging from 12.7 to 25.7 percentage points. The authors define habitual readers as
+voters who read one of the four newspapers in every survey wave in which they participated before
+the endorsement changes. These larger estimates suggest that greater exposure to newspapers may
+increase media persuasion. However, habitual readers may differ from other readers in several
+ways, so this finding alone does not establish a causal relationship between reading frequency and
+persuasion (Ladd \& Lenz, 2009, pp. 398--403).
+
+\subsection{Causal Inference Methods}
+
+This paper uses a quasi-experimental design based on panel data from the British Election Panel
+Study (BEPS). The authors exploit the unexpected changes in newspaper endorsements as a natural
+experiment. However, since newspaper readership was not randomly assigned, several statistical
+methods are needed to address potential confounding and selection bias.
+
+\subsubsection{Difference-in-Differences}
+
+Difference-in-Differences (DiD) is the main causal inference method used in this paper. The
+authors use data from the British Election Panel Study (BEPS) to compare changes in Labour voting
+between the treatment and control groups from 1992 to 1997.
+
+Let \(Z_i=1\) represent the treatment group and \(Z_i=0\) represent the control group. Let
+\(Y_{it}=1\) indicate that voter \(i\) votes for Labour at time \(t\), and \(Y_{it}=0\) otherwise.
+The DiD estimator is defined as:
+
+\[
+\hat{\tau}_{DiD}
+=
+(\bar{Y}_{1997,1}-\bar{Y}_{1992,1})
+-
+(\bar{Y}_{1997,0}-\bar{Y}_{1992,0})
+\]
+
+Since Labour became more popular during this period, simply comparing voting outcomes in the
+treatment group before and after the endorsement changes may overestimate the media's effect. DiD
+uses the change in the control group to remove the common time trend.
+
+The key identifying assumption is the parallel trends assumption. It assumes that, without
+treatment, the average change in Labour voting would have been the same in both groups. If this
+assumption and other necessary conditions hold, DiD identifies the Average Treatment Effect on the
+Treated (ATT):
+
+\[
+\tau_{ATT}
+=
+E[Y_{1997}(1)-Y_{1997}(0)\mid Z=1]
+\]
+
+This method helps separate the effect of newspaper endorsement changes from changes in the overall
+political environment, providing a more credible estimate of the causal effect.
+
+\subsubsection{Multivariate Probit Regression}
+
+Although DiD accounts for common time trends, the treatment and control groups may still differ in
+political preferences, education, socioeconomic backgrounds, and political knowledge. These
+factors may affect both newspaper readership and voting behavior, leading to confounding bias.
+
+To control for these differences, the authors use a multivariate Probit regression model. The
+dependent variable is whether a voter voted for Labour in 1997, and the explanatory variables
+include treatment status and pre-treatment covariates. The model is defined as:
+
+\[
+P(Y_i=1\mid Z_i,X_i)
+=
+\Phi(\alpha+\beta Z_i+\gamma^TX_i)
+\]
+
+where \(Z_i\) represents treatment status, \(X_i\) represents pre-treatment covariates, and
+\(\Phi\) is the cumulative distribution function of the standard normal distribution.
+
+Using pre-treatment covariates helps avoid controlling for variables that may have already been
+affected by the treatment, reducing the risk of post-treatment bias. After controlling for
+observed covariates, the estimated treatment effect is 12.2 percentage points for all treated
+readers and 23.1 percentage points for habitual readers. These results show that the estimated
+media persuasion effects remain positive after controlling for observed confounders.
+
+Since Probit regression coefficients cannot be directly interpreted as changes in voting
+probability, the authors report marginal treatment effects calculated for a specific voter profile
+rather than the regression coefficients themselves (Ladd \& Lenz, 2009, p. 400).
+
+\subsubsection{Exact Matching}
+
+Parametric regression relies on assumptions about the functional form of the model. If the model
+is incorrectly specified, treatment effect estimates may still be biased even after controlling
+for relevant covariates. Therefore, the authors use Exact Matching to match voters in the
+treatment and control groups based on key pre-treatment covariates. These covariates include prior
+voting choices, party identification, party support, and political knowledge.
+
+The authors remove observations without suitable matches to make the two groups identical on these
+key characteristics. This helps reduce observed confounding bias and dependence on model
+specification. The matched sample includes 192 treated voters and 192 control voters.
+
+The estimated treatment effects using Exact Matching combined with DiD and Probit Regression are
+10.9 and 14.0 percentage points, respectively. These results show that the estimated media
+persuasion effects remain positive even when comparing voters with the same key pre-treatment
+characteristics (Ladd \& Lenz, 2009, pp. 400--402).
+
+\subsubsection{Genetic Matching}
+
+One limitation of Exact Matching is that as the number of matching variables increases, it becomes
+more difficult to find individuals with identical characteristics across all variables. This may
+lead to a substantial loss of observations. Therefore, the authors use Genetic Matching to improve
+covariate balance between the treatment and control groups by optimizing the weights assigned to
+covariates.
+
+As shown in the table below, the two groups differ in prior voting choices, political knowledge,
+and social class before matching. Compared with Exact Matching, Genetic Matching further improves
+the balance of several covariates, particularly working-class identification and parents' voting
+choices. After Genetic Matching, the differences between the two groups are close to zero for all
+covariates listed in the table.
+
+For all treated readers, the estimated treatment effects using DiD and Probit Regression are 10.4
+and 9.6 percentage points, respectively. For habitual readers, the corresponding estimates are
+15.8 and 25.7 percentage points. These results show that the estimated media persuasion effects
+remain positive even after improving covariate balance, which further strengthens the credibility
+of the main findings.
+
+However, matching methods can only directly balance observed covariates and cannot completely rule
+out bias caused by unobserved confounders (Ladd \& Lenz, 2009, pp. 400--402).
+
+\begin{table}[H]
+\noindent\textbf{Table 3}\quad\emph{Covariate Balance Before and After Matching}\par\vspace{5pt}
+\small
+\renewcommand{\arraystretch}{1.16}
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+Covariate & \shortstack[r]{Before\\Matching} & \shortstack[r]{Exact\\Matching} & \shortstack[r]{Genetic\\Matching} \\
+\midrule
+Prior Labour Vote & \(0.066\) & \(0.000\) & \(0.000\) \\
+Prior Labour Support & \(0.025\) & \(0.000\) & \(-0.005\) \\
+Prior Political Knowledge & \(-0.126\) & \(0.000\) & \(-0.007\) \\
+Working-Class Identification & \(0.134\) & \(0.068\) & \(-0.001\) \\
+Parents Voted Labour & \(0.082\) & \(0.062\) & \(0.000\) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{Instrumental Variables}
+
+The authors also use Instrumental Variables (IV) to address potential self-selection bias.
+Although the main analysis defines treatment status based on newspaper readership in 1996, some
+voters may have anticipated that their newspapers would switch to supporting Labour and changed
+their reading choices in advance.
+
+To address this issue, the authors use newspaper readership in 1992 as an instrument for newspaper
+readership in 1996. They use the variation in treatment status provided by the instrument to
+estimate the effect of newspaper endorsement changes on voting behavior in 1997.
+
+The IV estimate is 10.9 percentage points, with a standard error of 5.2 percentage points and a
+p-value of 0.016. For habitual readers, the estimated treatment effect is 13.4 percentage points.
+These results are consistent with those from other estimation methods, suggesting that changes in
+newspaper readership in anticipation of the endorsements are unlikely to fully explain the
+observed media persuasion effects.
+
+However, the causal interpretation of IV relies on several identifying assumptions, including
+relevance, exogeneity, and the exclusion restriction. For example, newspaper readership in 1992
+should not affect voting behavior in 1997 through channels other than treatment status in 1996.
+Therefore, although the IV results strengthen the credibility of the main findings, potential
+self-selection bias cannot be completely ruled out (Ladd \& Lenz, 2009, p. 403).
+
+\subsection{Robustness of the Findings}
+
+In addition to using multiple causal inference methods, the authors conduct several robustness
+checks to examine whether the observed treatment effects could be explained by other factors.
+These checks are important because consistent results across different statistical methods do not
+necessarily establish a causal relationship.
+
+\subsubsection{Placebo Test 1}
+
+The first placebo test examines whether matching adequately accounts for differences in political
+preferences before treatment. Although there was no general election in 1996, respondents were
+asked which party they would vote for if an election were held.
+
+Before matching, the treatment group was 6.6 percentage points more likely to intend to vote for
+Labour than the control group. After Exact Matching and Genetic Matching, this difference
+decreased to 2.2 and 1.7 percentage points, respectively. Importantly, 1996 voting intentions were
+not used as a matching variable.
+
+These results suggest that the selected covariates account for most of the observed differences in
+pre-treatment voting intentions (Ladd \& Lenz, 2009, p. 403).
+
+\subsubsection{Placebo Test 2}
+
+The second placebo test examines potential unobserved confounding. The authors identify 120
+control group members who previously read one of the four newspapers but stopped reading before
+1996. These voters may share similar characteristics with treated readers but presumably did not
+receive the treatment.
+
+Compared with other control group members, former readers were 3.59 percentage points less likely
+to switch their votes to Labour, with a standard error of 3.8 percentage points. This difference
+is not statistically significant. Therefore, the characteristics associated with earlier newspaper
+readership are unlikely to fully explain the observed treatment effects (Ladd \& Lenz, 2009, p.
+403).
+
+\subsubsection{Sensitivity Analysis}
+
+The authors conduct a sensitivity analysis to examine how strong an omitted variable would need to
+be to explain the baseline DiD estimate of 8.6 percentage points.
+
+If an omitted variable were as predictive of voting behavior in 1997 as prior voting choices, its
+difference between the treatment and control groups would need to exceed 0.30 on a scale from 0 to
+1 to fully explain the estimated effect. However, the largest difference among observed covariates
+is only 0.134, corresponding to working-class identification.
+
+Under this assumption, the omitted variable would need to have more than twice the largest
+observed imbalance. This suggests that omitted variable bias is unlikely to fully explain the main
+findings, although it cannot be completely ruled out (Ladd \& Lenz, 2009, p. 403).
+
+\subsubsection{Treatment Timing and Reverse Causality}
+
+An alternative explanation is that newspapers changed their political positions in response to
+changes in readers' political preferences rather than influencing those preferences.
+
+To examine this possibility, the authors compare changes in Labour voting and voting intentions
+before and after 1996. Figure 2 of the original paper shows that the treatment group did not
+experience a stronger shift toward Labour than the control group between 1992 and 1996. The
+treatment effect emerged between 1996 and 1997 among both all treated readers and habitual
+readers.
+
+This pattern supports the parallel trends assumption and makes reverse causality less plausible.
+However, the authors cannot completely rule out changes in readers' preferences after the 1996
+survey but before the endorsement changes (Ladd \& Lenz, 2009, p. 404).
+
+\subsubsection{Alternative Baseline and Newspaper Heterogeneity}
+
+The authors conduct two additional checks to examine whether the results depend on the baseline
+year or a particular newspaper.
+
+First, they use 1996 instead of 1992 as the baseline year. The Probit regression produces a
+treatment coefficient of 0.71, with a standard error of 0.18, corresponding to a marginal
+treatment effect of approximately 10 percentage points.
+
+Second, they separately analyze readers of The Sun and readers of the other three newspapers. The
+baseline DiD estimates are 6.2 and 16.1 percentage points, respectively. Both estimates are
+positive, suggesting that the media persuasion effect is not limited to The Sun.
+
+However, the small sample sizes for the other newspapers limit the precision of individual
+newspaper estimates (Ladd \& Lenz, 2009, pp. 403, 408).
+
+\subsubsection{Self-Selection and Panel Attrition}
+
+The authors examine whether Conservative supporters were more likely to stop reading the four
+newspapers before treatment or drop out of the panel.
+
+Between 1992 and 1996, the newspaper readership defection rates were 36.6\% for Labour voters and
+36.5\% for Conservative voters. These nearly identical rates provide little evidence of
+differential pre-treatment readership defection.
+
+Between 1992 and 1997, the panel attrition rates were 47\% for Labour voters and 44\% for
+Conservative voters. Similarly, the attrition rates were 50\% among strong Labour supporters and
+43\% among strong Labour opponents. These results do not support the explanation that Conservative
+supporters were more likely to leave the panel.
+
+Nevertheless, the relatively high attrition rates and some evidence of self-selection between 1996
+and 1997 remain potential limitations (Ladd \& Lenz, 2009, p. 405).
+
+\subsection{Interpretation and Contribution}
+
+Between 1992 and 1997, the share of voters who voted for Labour rose by 19.4 percentage points
+among readers of the four newspapers that switched to Labour and by 10.8 points in the control
+group. If the two groups would have followed similar trends without the switch, the extra rise of
+8.6 points is the estimated effect on the papers' readers. All seven estimates in Table 2 of the
+original paper point in the same direction, though the size of the effect varies. Each method also
+gives a larger estimate for habitual readers, who read one of the four papers in every survey they
+took part in before the switch. For example, the DiD estimate was 12.7 points for habitual readers
+and 8.6 points for all readers. This suggests that newspapers may have more influence on people
+who read them regularly. However, habitual readers may also differ from other readers in ways that
+affect how they vote, so we cannot say that regular reading alone caused the larger effect.
+Overall, the findings suggest that newspapers can sometimes persuade existing readers to change
+how they vote. Ladd \& Lenz, 2009, Table 2
+
+\section[The Assessment {[C]}]{The Assessment\quad{\normalsize\normalfont\itshape [C]}}
+
+\subsection{Identifying assumptions}
+
+The paper relies on four main assumptions.
+
+First, the authors assume \textbf{parallel trends} for the DiD analysis. They assume that if the
+four newspapers had not switched to Labour, the share of voters who voted for Labour would have
+changed by about the same amount in both groups. This allows the authors to use the change in the
+control group to estimate what would have happened to readers of the four papers without the
+switch.
+
+Second, the DiD analysis in this paper also relies on another assumption. The authors assume that
+readers did not choose these papers because they expected them to support Labour. They also assume
+that the papers did not switch to Labour because their readers were already moving toward the
+party. The authors need these assumptions to interpret the DiD result. Otherwise, the larger rise
+in Labour voting among readers could reflect a change in their views that began before the papers
+switched.
+
+Third, the authors rely on \textbf{conditional ignorability} when they use Probit, exact matching,
+and genetic matching to compare voters with similar backgrounds. They take into account how people
+voted in 1992, which party they supported, and other factors. They assume that after accounting
+for these factors, no hidden factor still affects both which newspaper people read and how they
+vote. Otherwise, that hidden factor could explain why the two groups voted differently.
+
+Fourth, the authors assume the \textbf{exclusion restriction} holds for the instrumental variables
+(IV) analysis. They use what people read in 1992 to predict whether they still read one of the
+four papers before the 1997 election. They assume that reading one of these papers in 1992 could
+affect a person's 1997 vote only through this later readership. Without this assumption, a lasting
+effect of what people read in 1992 could be mistaken for an effect of the papers' switch to
+Labour.
+
+\subsection{Strengths}
+
+Figure 2 of the original paper shows why the parallel trends assumption is reasonable. In 1992,
+about 39\% of readers of the four papers voted for Labour, compared with about 32\% of the control
+group. In 1996, about 51\% of readers and 44\% of the control group said they would vote for
+Labour. Support rose by about 12 percentage points in each group. Readers started about 7 points
+ahead, and four years later, they were still about 7 points ahead. Since the two groups had
+changed by about the same amount before the switch, the authors had a good reason to use the
+change in the control group to estimate how much support for Labour would have grown among readers
+without the switch.
+
+The authors also give two reasons to trust the assumption about the timing of the switch. First,
+the papers switched suddenly, and the authors had already recorded which papers people read. This
+makes it less likely that readers chose those papers because they expected them to support Labour.
+Second, the 1996 survey helps us check whether the papers were following their readers. If the
+papers switched because their readers were already moving toward Labour, we might expect support
+for Labour to have risen faster among those readers before the switch. By 1996, support had risen
+by about the same amount in both groups. The gap grew between 1996 and 1997, when the papers
+switched. This makes it less likely that the papers were simply following their readers. Still,
+the survey cannot tell us whether some readers changed their minds after the 1996 survey but
+before the papers announced the switch.
+
+The 1996 survey gives us a reason to trust the third assumption, conditional ignorability. Before
+the papers switched to Labour, voters were asked which party they would vote for if an election
+were held. Before matching, readers of the four papers were 6.6 percentage points more likely than
+the control group to say they would vote for Labour. The authors then compared voters in the
+treatment group with voters in the control group who had similar backgrounds. After exact
+matching, this gap fell to 2.2 points. After genetic matching, it fell to 1.7 points. The authors
+did not use voters' 1996 voting intentions to match voters. They used other information, such as
+how people had voted in 1992 and which party they supported. Even so, the matched groups gave
+similar answers. This suggests that matching accounted for much of the difference in the groups'
+political views before the papers switched (Ladd \& Lenz, 2009, p. 403).
+
+\subsection{Limitations}
+
+One limitation of the IV analysis is that reading a newspaper in 1992 may have had a lasting
+effect on how a person voted in 1997. For example, a reader may have formed a strong opinion about
+a party after reading about it in 1992. Even if they stopped reading the paper before it switched
+to Labour, that opinion could still have shaped their vote. In that case, the exclusion
+restriction would fail, and the IV estimate could mix the effect of the earlier coverage with the
+effect of the paper's later switch to Labour.
+
+Another possible limitation for this paper is that readers may have shared what they read with
+family or friends. Some of these people may have been in the control group because they did not
+read the four papers themselves. If these conversations changed how they voted, the newspapers may
+have influenced people in both groups. This would violate the no-interference part of SUTVA.
+
+\section{The Reimplementation}
+
+\subsection{All Readers}
+
+\begin{table}[H]
+\caption{Original and replicated estimates for all readers}\label{tab:all-readers}
+\small
+\renewcommand{\arraystretch}{1.16}
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\linewidth}{@{}rXrrr@{}}
+\toprule
+\shortstack[r]{Table 2\\column} & Method & \shortstack[r]{Original\\paper (\%)} & \shortstack[r]{Replication\\(\%)} & \shortstack[r]{Difference\\(\%)} \\
+\midrule
+1 & DiD without matching & \(8.6\) & \(8.35\) & \(-0.25\) \\
+2 & Probit without matching & \(12.2\) & \(11.31\) & \(-0.89\) \\
+3 & DiD after exact matching & \(10.9\) & \(7.53\) & \(-3.37\) \\
+4 & Probit after exact matching & \(14.0\) & \(7.47\) & \(-6.53\) \\
+5 & DiD after genetic matching & \(10.4\) & \(11.68\) & \(+1.28\) \\
+6 & Probit after genetic matching & \(9.6\) & \(8.23\) & \(-1.37\) \\
+7 & Instrumental variables & \(10.9\) & \(10.66\) & \(-0.24\) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+For all readers, all seven estimates were positive, just as in the original paper. This means that
+the original paper and our replication found that readers of the four newspapers were more likely
+to vote for Labour after the papers switched than they would have been without the switch. Most of
+our estimates were close to the paper's results. The largest gap was for Probit after exact
+matching. We estimated 7.47\%, while the paper reported 14.0\%.
+
+One possible reason for the gap is that our Probit model and the paper's Probit model used
+different matched samples. After we matched readers of the four papers with similar voters in the
+control group, 196 treated readers remained in our sample, compared with 192 in the original
+paper. How missing values were filled in may have affected who found an exact match. We used an
+iterative regression model to estimate missing values from each voter's other information, then
+rounded party support and political knowledge scores to their original levels before matching. The
+paper also filled in missing values, but the authors did not report the exact algorithm they used.
+The paper also explains how it gave readers and controls equal total weight within each matched
+group, but it does not fully explain how much each group counted in the final estimate.
+Differences in who was matched and how much weight they received could explain part of the gap in
+the Probit results.
+
+\subsection{Habitual Readers}
+
+\begin{table}[H]
+\caption{Original and replicated estimates for habitual readers}\label{tab:habitual-readers}
+\small
+\renewcommand{\arraystretch}{1.16}
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\linewidth}{@{}rXrrr@{}}
+\toprule
+\shortstack[r]{Table 2\\column} & Method & \shortstack[r]{Original\\paper (\%)} & \shortstack[r]{Replication\\(\%)} & \shortstack[r]{Difference\\(\%)} \\
+\midrule
+1 & DiD without matching & \(12.7\) & \(11.19\) & \(-1.51\) \\
+2 & Probit without matching & \(23.1\) & \(18.99\) & \(-4.11\) \\
+3 & DiD after exact matching & \(17.9\) & \(12.61\) & \(-5.29\) \\
+4 & Probit after exact matching & \(23.4\) & \(15.24\) & \(-8.16\) \\
+5 & DiD after genetic matching & \(15.8\) & \(9.00\) & \(-6.80\) \\
+6 & Probit after genetic matching & \(25.7\) & \(21.42\) & \(-4.28\) \\
+7 & Instrumental variables & \(13.4\) & \(12.26\) & \(-1.14\) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+For habitual readers, all seven estimates were positive in both the original paper and our
+replication, but our estimates were lower than the paper's for all seven methods. The two closest
+to the paper's results were IV and DiD without matching. However, as we found for all readers, the
+largest gap was for Probit after exact matching. Our estimate was 15.24\%, while the paper
+reported 23.4\%. The gap may depend on which voters were matched and how much each voter counted.
+
+In addition, the paper found a larger effect for habitual readers than for all readers with every
+method. We found the same pattern with six of the seven methods. The exception was DiD after
+genetic matching. The paper's estimate rose from 10.4\% for all readers to 15.8\% for habitual
+readers. Ours fell from 11.68\% to 9.00\%. One possible reason is that the two sets of matching
+rules may have selected different controls. In footnote 13, the authors say that eight measures
+had to match exactly for genetic matching, but they do not say which eight. We tried requiring all
+nine measures listed in the paper to match exactly. With this rule, there was a large gap between
+our DiD estimate for habitual readers and the paper's estimate. We also tried requiring only three
+measures to match exactly, all based on how people voted in 1992. Of the two rules we tried, the
+three measures gave us results closer to the paper for both DiD and Probit among habitual readers.
+
+\section*{References}
+
+\begin{list}{}{\setlength{\leftmargin}{1.5em}\setlength{\itemindent}{-1.5em}
+  \setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}}
+\item Ladd, J. M., \& Lenz, G. S. (2009). Exploiting a rare communication shift to document the
+persuasive power of the news media. \emph{American Journal of Political Science}, 53(2), 394--410.
+\item Heath, A., Evans, G., \& Martin, J. (1994). The measurement of core beliefs and values.
+\emph{British Journal of Political Science}, 24(1), 115--132.
+\item King, G., Honaker, J., Joseph, A., \& Scheve, K. (2001). Analyzing incomplete political
+science data. \emph{American Political Science Review}, 95(1), 49--69.
+\item Heath, A., Jowell, R., Curtice, J., et al. \emph{British General Election Panel Survey,
+1992--1997} (ICPSR 2616).
+\item \emph{[Course readings cited]}
+\end{list}
+
+\section*{Appendix}
+
+\begin{itemize}
+\item Full replicated Table 1 and Table 3.
+\end{itemize}
+
+\end{document}
